@@ -17,10 +17,21 @@
     "me-south-1": "",
     "mx-central-1": "The security token included in the request is invalid"
   },
-  "generatedAt": "2026-11-27T22:26:49.123Z",
+  "generatedAt": "2026-12-02T12:09:47.832Z",
   "regions": {
     "ap-northeast-1": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-northeast-1"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -1353,6 +1364,17 @@
     "ap-northeast-2": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-northeast-2"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -2014,6 +2036,17 @@
     "ap-northeast-3": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-northeast-3"
+          ]
+        },
+        {
           "description": "Routes requests to Anthropic Claude Fable 5 globally across all supported AWS Regions.",
           "models": [
             "anthropic.claude-fable-5"
@@ -2529,6 +2562,17 @@
     },
     "ap-south-1": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-south-1"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -3741,6 +3785,17 @@
     "ap-southeast-1": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-southeast-1"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -4307,6 +4362,17 @@
     },
     "ap-southeast-2": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ap-southeast-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -5681,6 +5747,17 @@
     "ca-central-1": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "ca-central-1"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -6766,6 +6843,17 @@
     "eu-central-1": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "eu-central-1"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -7796,6 +7884,17 @@
     "eu-north-1": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "eu-north-1"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -8821,6 +8920,17 @@
     },
     "eu-west-1": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "eu-west-1"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -10182,6 +10292,17 @@
     },
     "eu-west-2": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "eu-west-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -11613,6 +11734,17 @@
     "eu-west-3": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "eu-west-3"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -12492,6 +12624,17 @@
     },
     "sa-east-1": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "sa-east-1"
+          ]
+        },
         {
           "description": "Routes requests to Anthropic Claude Fable 5 globally across all supported AWS Regions.",
           "models": [
@@ -13482,6 +13625,17 @@
     },
     "us-east-1": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-1"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -14775,6 +14929,21 @@
       ],
       "regional": [
         {
+          "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+          "geo": "us",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "us.amazon.ergo-1.0",
+          "profileName": "US Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite in us-east-1, us-west-2 and us-east-2.",
           "geo": "us",
           "models": [
@@ -15764,6 +15933,17 @@
     },
     "us-east-2": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -16779,6 +16959,21 @@
       ],
       "regional": [
         {
+          "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+          "geo": "us",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "us.amazon.ergo-1.0",
+          "profileName": "US Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite in us-west-2, us-east-1 and us-east-2.",
           "geo": "us",
           "models": [
@@ -17748,6 +17943,17 @@
     "us-west-1": {
       "global": [
         {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-west-1"
+          ]
+        },
+        {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
             "amazon.nova-2-lite-v1:0"
@@ -18146,6 +18352,21 @@
       ],
       "onDemand": [],
       "regional": [
+        {
+          "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+          "geo": "us",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "us.amazon.ergo-1.0",
+          "profileName": "US Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite in us-east-1, us-east-2, us-west-1 and us-west-2.",
           "geo": "us",
@@ -18777,6 +18998,17 @@
     },
     "us-west-2": {
       "global": [
+        {
+          "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "global.amazon.ergo-1.0",
+          "profileName": "Global Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-west-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite globally across all supported AWS Regions.",
           "models": [
@@ -20092,6 +20324,21 @@
         }
       ],
       "regional": [
+        {
+          "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+          "geo": "us",
+          "models": [
+            "amazon.ergo-1.0"
+          ],
+          "profileId": "us.amazon.ergo-1.0",
+          "profileName": "US Amazon Ergo 1.0",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
+        },
         {
           "description": "Routes requests to Amazon Nova 2 Lite in us-west-2, us-east-1 and us-east-2.",
           "geo": "us",
