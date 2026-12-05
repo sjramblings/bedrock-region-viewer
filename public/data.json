@@ -17,7 +17,7 @@
     "me-south-1": "",
     "mx-central-1": "The security token included in the request is invalid"
   },
-  "generatedAt": "2026-12-02T12:09:47.832Z",
+  "generatedAt": "2026-12-05T21:40:26.687Z",
   "regions": {
     "ap-northeast-1": {
       "global": [
@@ -435,6 +435,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "ap-northeast-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "ap-northeast-1"
           ]
@@ -1769,6 +1780,17 @@
           "routeRegions": [
             "ap-northeast-2"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "ap-northeast-2"
+          ]
         }
       ],
       "onDemand": [
@@ -2430,6 +2452,17 @@
           "routeRegions": [
             "ap-northeast-3"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "ap-northeast-3"
+          ]
         }
       ],
       "onDemand": [
@@ -2965,6 +2998,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "ap-south-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "ap-south-1"
           ]
@@ -4190,6 +4234,17 @@
           "routeRegions": [
             "ap-southeast-1"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "ap-southeast-1"
+          ]
         }
       ],
       "onDemand": [
@@ -4765,6 +4820,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "ap-southeast-2"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "ap-southeast-2"
           ]
@@ -6152,6 +6218,17 @@
           "routeRegions": [
             "ca-central-1"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "ca-central-1"
+          ]
         }
       ],
       "onDemand": [
@@ -7248,6 +7325,17 @@
           "routeRegions": [
             "eu-central-1"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "eu-central-1"
+          ]
         }
       ],
       "onDemand": [
@@ -8286,6 +8374,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "eu-north-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "eu-north-1"
           ]
@@ -9334,6 +9433,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "eu-west-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "eu-west-1"
           ]
@@ -10695,6 +10805,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "eu-west-2"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "eu-west-2"
           ]
@@ -12139,6 +12260,17 @@
           "routeRegions": [
             "eu-west-3"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
+          "routeRegions": [
+            "eu-west-3"
+          ]
         }
       ],
       "onDemand": [
@@ -13016,6 +13148,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "sa-east-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "sa-east-1"
           ]
@@ -14028,6 +14171,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "us-east-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "us-east-1"
           ]
@@ -15928,6 +16082,20 @@
             "us-east-2",
             "us-west-2"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+          "geo": "us",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "us.zai.glm-5.4",
+          "profileName": "US Z.AI GLM 5.4",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-2"
+          ]
         }
       ]
     },
@@ -16347,6 +16515,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "us-east-2"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "us-east-2"
           ]
@@ -17937,6 +18116,20 @@
             "us-east-2",
             "us-west-2"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+          "geo": "us",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "us.zai.glm-5.4",
+          "profileName": "US Z.AI GLM 5.4",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-2"
+          ]
         }
       ]
     },
@@ -18345,6 +18538,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "us-west-1"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "us-west-1"
           ]
@@ -18993,6 +19197,21 @@
             "us-west-1",
             "us-west-2"
           ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-1, us-west-2.",
+          "geo": "us",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "us.zai.glm-5.4",
+          "profileName": "US Z.AI GLM 5.4",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-1",
+            "us-west-2"
+          ]
         }
       ]
     },
@@ -19412,6 +19631,17 @@
           ],
           "profileId": "global.zai.glm-5.3",
           "profileName": "Global Z.AI GLM 5.3",
+          "routeRegions": [
+            "us-west-2"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "global.zai.glm-5.4",
+          "profileName": "Global Z.AI GLM 5.4",
           "routeRegions": [
             "us-west-2"
           ]
@@ -21293,6 +21523,20 @@
           ],
           "profileId": "us.zai.glm-5.3",
           "profileName": "US Z.AI GLM 5.3",
+          "routeRegions": [
+            "us-east-1",
+            "us-east-2",
+            "us-west-2"
+          ]
+        },
+        {
+          "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+          "geo": "us",
+          "models": [
+            "zai.glm-5.4"
+          ],
+          "profileId": "us.zai.glm-5.4",
+          "profileName": "US Z.AI GLM 5.4",
           "routeRegions": [
             "us-east-1",
             "us-east-2",
