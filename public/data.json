@@ -17,7 +17,7 @@
     "me-south-1": "",
     "mx-central-1": "The security token included in the request is invalid"
   },
-  "generatedAt": "2026-12-05T21:40:26.687Z",
+  "generatedAt": "2026-12-08T03:18:02.356Z",
   "regions": {
     "ap-northeast-1": {
       "global": [
@@ -1369,6 +1369,19 @@
             "ap-northeast-1",
             "ap-northeast-3"
           ]
+        },
+        {
+          "description": "Routes requests to Claude Sonnet 5.5 in ap-northeast-3, ap-northeast-1.",
+          "geo": "jp",
+          "models": [
+            "anthropic.claude-sonnet-5-5"
+          ],
+          "profileId": "jp.anthropic.claude-sonnet-5-5",
+          "profileName": "JP Anthropic Claude Sonnet 5.5",
+          "routeRegions": [
+            "ap-northeast-1",
+            "ap-northeast-3"
+          ]
         }
       ]
     },
@@ -2586,6 +2599,19 @@
           ],
           "profileId": "jp.anthropic.claude-sonnet-4-6",
           "profileName": "JP Anthropic Claude Sonnet 4.6",
+          "routeRegions": [
+            "ap-northeast-1",
+            "ap-northeast-3"
+          ]
+        },
+        {
+          "description": "Routes requests to Claude Sonnet 5.5 in ap-northeast-3, ap-northeast-1.",
+          "geo": "jp",
+          "models": [
+            "anthropic.claude-sonnet-5-5"
+          ],
+          "profileId": "jp.anthropic.claude-sonnet-5-5",
+          "profileName": "JP Anthropic Claude Sonnet 5.5",
           "routeRegions": [
             "ap-northeast-1",
             "ap-northeast-3"
