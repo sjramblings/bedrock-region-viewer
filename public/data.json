@@ -17,7 +17,7 @@
     "me-south-1": "",
     "mx-central-1": "The security token included in the request is invalid"
   },
-  "generatedAt": "2026-12-15T11:05:41.198Z",
+  "generatedAt": "2026-12-19T18:00:16.916Z",
   "regions": {
     "ap-northeast-1": {
       "global": [
@@ -1779,6 +1779,23 @@
           ],
           "modelId": "anthropic.claude-opus-5",
           "modelName": "Claude Opus 5",
+          "outputModalities": [
+            "TEXT"
+          ],
+          "providerName": "Anthropic",
+          "responseStreamingSupported": true
+        },
+        {
+          "inferenceTypesSupported": [
+            "INFERENCE_PROFILE",
+            "ON_DEMAND"
+          ],
+          "inputModalities": [
+            "IMAGE",
+            "TEXT"
+          ],
+          "modelId": "anthropic.claude-opus-5-5",
+          "modelName": "Claude Opus 5.5",
           "outputModalities": [
             "TEXT"
           ],
