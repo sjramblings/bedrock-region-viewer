@@ -17,7 +17,7 @@
     "me-south-1": "",
     "mx-central-1": "The security token included in the request is invalid"
   },
-  "generatedAt": "2026-12-22T20:07:34.926Z",
+  "generatedAt": "2026-12-24T19:44:51.850Z",
   "regions": {
     "ap-northeast-1": {
       "global": [
@@ -1883,24 +1883,6 @@
         },
         {
           "inferenceTypesSupported": [
-            "ON_DEMAND"
-          ],
-          "inputModalities": [
-            "IMAGE",
-            "SPEECH",
-            "TEXT",
-            "VIDEO"
-          ],
-          "modelId": "twelvelabs.marengo-embed-2-7-v1:0",
-          "modelName": "Marengo Embed v2.7",
-          "outputModalities": [
-            "EMBEDDING"
-          ],
-          "providerName": "TwelveLabs",
-          "responseStreamingSupported": false
-        },
-        {
-          "inferenceTypesSupported": [
             "INFERENCE_PROFILE",
             "ON_DEMAND"
           ],
@@ -1967,26 +1949,6 @@
             "ap-south-1",
             "ap-southeast-1",
             "ap-southeast-2"
-          ]
-        },
-        {
-          "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in ap-northeast-2, ap-northeast-1, ap-northeast-3, ap-southeast-2, ap-southeast-4, ap-south-2, ap-south-1, ap-southeast-1 and ap-southeast-3.",
-          "geo": "apac",
-          "models": [
-            "twelvelabs.marengo-embed-2-7-v1:0"
-          ],
-          "profileId": "apac.twelvelabs.marengo-embed-2-7-v1:0",
-          "profileName": "APAC TwelveLabs Marengo Embed v2.7",
-          "routeRegions": [
-            "ap-northeast-1",
-            "ap-northeast-2",
-            "ap-northeast-3",
-            "ap-south-1",
-            "ap-south-2",
-            "ap-southeast-1",
-            "ap-southeast-2",
-            "ap-southeast-3",
-            "ap-southeast-4"
           ]
         },
         {
@@ -7640,6 +7602,23 @@
           ]
         },
         {
+          "description": "Routes requests to Claude Fable 5.2 in eu-north-1, eu-west-3, eu-south-1, eu-south-2, eu-west-1, eu-central-1.",
+          "geo": "eu",
+          "models": [
+            "anthropic.claude-fable-5-2"
+          ],
+          "profileId": "eu.anthropic.claude-fable-5-2",
+          "profileName": "EU Anthropic Claude Fable 5.2",
+          "routeRegions": [
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-south-2",
+            "eu-west-1",
+            "eu-west-3"
+          ]
+        },
+        {
           "description": "Routes requests to Anthropic Claude Haiku 4.5 in eu-central-1, eu-north-1, eu-south-1, eu-south-2, eu-west-1 and eu-west-3.",
           "geo": "eu",
           "models": [
@@ -8716,6 +8695,23 @@
           "routeRegions": [
             "eu-central-1",
             "eu-north-1",
+            "eu-west-1",
+            "eu-west-3"
+          ]
+        },
+        {
+          "description": "Routes requests to Claude Fable 5.2 in eu-north-1, eu-west-3, eu-south-1, eu-south-2, eu-west-1, eu-central-1.",
+          "geo": "eu",
+          "models": [
+            "anthropic.claude-fable-5-2"
+          ],
+          "profileId": "eu.anthropic.claude-fable-5-2",
+          "profileName": "EU Anthropic Claude Fable 5.2",
+          "routeRegions": [
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-south-2",
             "eu-west-1",
             "eu-west-3"
           ]
@@ -9943,24 +9939,6 @@
             "ON_DEMAND"
           ],
           "inputModalities": [
-            "IMAGE",
-            "SPEECH",
-            "TEXT",
-            "VIDEO"
-          ],
-          "modelId": "twelvelabs.marengo-embed-2-7-v1:0",
-          "modelName": "Marengo Embed v2.7",
-          "outputModalities": [
-            "EMBEDDING"
-          ],
-          "providerName": "TwelveLabs",
-          "responseStreamingSupported": false
-        },
-        {
-          "inferenceTypesSupported": [
-            "ON_DEMAND"
-          ],
-          "inputModalities": [
             "TEXT"
           ],
           "modelId": "zai.glm-4.7-flash",
@@ -10031,6 +10009,23 @@
           "routeRegions": [
             "eu-central-1",
             "eu-north-1",
+            "eu-west-1",
+            "eu-west-3"
+          ]
+        },
+        {
+          "description": "Routes requests to Claude Fable 5.2 in eu-north-1, eu-west-3, eu-south-1, eu-south-2, eu-west-1, eu-central-1.",
+          "geo": "eu",
+          "models": [
+            "anthropic.claude-fable-5-2"
+          ],
+          "profileId": "eu.anthropic.claude-fable-5-2",
+          "profileName": "EU Anthropic Claude Fable 5.2",
+          "routeRegions": [
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-south-2",
             "eu-west-1",
             "eu-west-3"
           ]
@@ -10267,23 +10262,6 @@
           "routeRegions": [
             "eu-central-1",
             "eu-north-1",
-            "eu-west-1",
-            "eu-west-3"
-          ]
-        },
-        {
-          "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in eu-west-1, eu-central-1, eu-south-1, eu-west-3, eu-south-2 and eu-north-1.",
-          "geo": "eu",
-          "models": [
-            "twelvelabs.marengo-embed-2-7-v1:0"
-          ],
-          "profileId": "eu.twelvelabs.marengo-embed-2-7-v1:0",
-          "profileName": "EU TwelveLabs Marengo Embed v2.7",
-          "routeRegions": [
-            "eu-central-1",
-            "eu-north-1",
-            "eu-south-1",
-            "eu-south-2",
             "eu-west-1",
             "eu-west-3"
           ]
@@ -11590,6 +11568,24 @@
       ],
       "regional": [
         {
+          "description": "Routes requests to Claude Fable 5.2 in eu-north-1, eu-west-3, eu-south-1, eu-west-2, eu-south-2, eu-west-1, eu-central-1.",
+          "geo": "eu",
+          "models": [
+            "anthropic.claude-fable-5-2"
+          ],
+          "profileId": "eu.anthropic.claude-fable-5-2",
+          "profileName": "EU Anthropic Claude Fable 5.2",
+          "routeRegions": [
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-south-2",
+            "eu-west-1",
+            "eu-west-2",
+            "eu-west-3"
+          ]
+        },
+        {
           "description": "Routes requests to Anthropic Claude Haiku 4.5 in eu-central-1, eu-north-1, eu-south-1, eu-south-2, eu-west-1, eu-west-2 and eu-west-3.",
           "geo": "eu",
           "models": [
@@ -12463,6 +12459,23 @@
           "routeRegions": [
             "eu-central-1",
             "eu-north-1",
+            "eu-west-1",
+            "eu-west-3"
+          ]
+        },
+        {
+          "description": "Routes requests to Claude Fable 5.2 in eu-north-1, eu-west-3, eu-south-1, eu-south-2, eu-west-1, eu-central-1.",
+          "geo": "eu",
+          "models": [
+            "anthropic.claude-fable-5-2"
+          ],
+          "profileId": "eu.anthropic.claude-fable-5-2",
+          "profileName": "EU Anthropic Claude Fable 5.2",
+          "routeRegions": [
+            "eu-central-1",
+            "eu-north-1",
+            "eu-south-1",
+            "eu-south-2",
             "eu-west-1",
             "eu-west-3"
           ]
@@ -15020,24 +15033,6 @@
         },
         {
           "inferenceTypesSupported": [
-            "ON_DEMAND"
-          ],
-          "inputModalities": [
-            "IMAGE",
-            "SPEECH",
-            "TEXT",
-            "VIDEO"
-          ],
-          "modelId": "twelvelabs.marengo-embed-2-7-v1:0",
-          "modelName": "Marengo Embed v2.7",
-          "outputModalities": [
-            "EMBEDDING"
-          ],
-          "providerName": "TwelveLabs",
-          "responseStreamingSupported": false
-        },
-        {
-          "inferenceTypesSupported": [
             "INFERENCE_PROFILE",
             "ON_DEMAND"
           ],
@@ -15936,21 +15931,6 @@
           "routeRegions": [
             "us-east-1",
             "us-east-2",
-            "us-west-2"
-          ]
-        },
-        {
-          "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in us-east-1, us-east-2, us-west-2 and us-west-1.",
-          "geo": "us",
-          "models": [
-            "twelvelabs.marengo-embed-2-7-v1:0"
-          ],
-          "profileId": "us.twelvelabs.marengo-embed-2-7-v1:0",
-          "profileName": "US TwelveLabs Marengo Embed v2.7",
-          "routeRegions": [
-            "us-east-1",
-            "us-east-2",
-            "us-west-1",
             "us-west-2"
           ]
         },
